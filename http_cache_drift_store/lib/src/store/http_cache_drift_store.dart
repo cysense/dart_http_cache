@@ -46,7 +46,7 @@ class DriftCacheStore extends CacheStore {
           webDriftWorkerPath: webDriftWorkerPath,
           logStatements: logStatements,
         )) {
-    clean(staleOnly: true);
+    //clean(staleOnly: true);
   }
 
   @override
